@@ -1,0 +1,25 @@
+import numpy as np
+l=[10,20,30,40,50]
+a=np.array(l)
+print(a)
+print(a[3])
+print(a[1])
+print(a[-3])
+print(a[2:5])
+print(a[:3])
+# print(a[7])
+print("------------")
+l1=[[1,2,3],[4,5,6],[7,8,9]]
+a1=np.array(l1)
+print(a1[2][1])
+print(a1[1][2])
+print(a1[0][1])
+print(a1[2])
+print(a1[1])
+print("------------")
+l2=[[[1,2,3],[4,5,6]],[[7,8,9],[10,11,12]]]
+a2=np.array(l2)
+print(a2[0])
+print(a2[1][1][2])
+print(a2[0][0][0])
+print(a2[1][1][1])

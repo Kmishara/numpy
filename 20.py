@@ -1,0 +1,17 @@
+import numpy as np
+l=[[10,95,5],[18,113,1],[16,4,-1]]
+a=np.array(l)
+print(a)
+print("after sorting")
+a1=np.sort(a)
+print(a1)
+a2=np.sort(a,axis=1)
+print(a2)
+a3=np.sort(a,axis=0)
+print(a3)
+a4=np.sort(a,axis=0,kind='mergesort')
+a5=np.sort(a,axis=0,kind='quicksort')
+a6=np.sort(a,axis=0,kind='heapsort')
+print(a4)
+print(a5)
+print(a6)
